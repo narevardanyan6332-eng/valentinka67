@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Для Миленки ❤️</title>
+<style>
+body {
+    text-align: center;
+    font-family: "Courier New", monospace;
+    background-color: #DC143C;
+    margin-top: 100px;
+}
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    margin: 10px;
+    cursor: pointer;
+    border-radius: 10px;
+    border: none;
+}
+.yes { background-color: #FFFFFF; color: IndianRed; }
+.no { background-color: #E9967A; color: white; }
+img {
+    margin-top: 20px;
+    width: 250px;
+}
+</style>
+</head>
+<body>
+
+<h1 id="question">Будешь моей Валентинкой? 💖</h1>
+
+<button class="yes" onclick="answerYes()">Да</button>
+<button class="no" onclick="answerNo()">Ну хз</button>
+
+<div id="result"></div>
+
+<script>
+function answerYes() {
+    document.getElementById("question").innerText = "ДАА?? УРааа <33";
+    document.getElementById("result").innerHTML =
+        "<img src='https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif'>" + "<br><img src='me.jpg'>"
+}
+
+function answerNo() {
+    document.getElementById("question").innerText = "Но я ведь старалась 🥺";
+    document.getElementById("result").innerHTML =
+        "<button onclick='secondChance()'>Ладно, подумать еще раз</button>"+ "<br><img src='sademoji.jpg'>" + "<img src='https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExemI0eGFpNDgxbTc2c2d1ZjdzeGN2dDNqdWptYXFraDhnNmFhNW8xeSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/fhLgA6nJec3Cw/giphy.gif'>"
+}
+
+function secondChance() {
+    document.getElementById("question").innerText = "Ну пжпжпжп";
+    document.getElementById("result").innerHTML =
+        "<button onclick='answerYes()'>Ладно, да ❤️</button>" + "<img src='https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3bHAzbDB6N3p1bWpqbnVlamdva3ZvcWUwZDR4cnhxbDExbTJmNGJwcSZlcD12MV9naWZzX3NlYXJjaCZjdD1n/sUW2qRF1XtN30h27Sr/giphy.gif'>"
+
+}
+</script>
+
+</body>
+</html>
